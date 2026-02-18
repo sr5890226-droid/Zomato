@@ -1,2 +1,2 @@
 # Zomato
-This is the first application of Zomato
+Online food delivery application
